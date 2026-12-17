@@ -1,22 +1,58 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="stylesheet" href="../style.css"/>
     <title>Приглашение на свадьбу</title>
 </head>
 <body>
-    <main class="container">
-        <header class="hero">
-        <div class="eyebrow">Приглашение для семьи</div>
-        <h1>Анна и Максим</h1>
-        <div class="date">15 июня 2027</div>
-        <p class="intro">
-            Будем очень счастливы разделить этот день с самыми близкими —
-            ждём вас с самого начала, на торжественной регистрации в ЗАГСе.
-        </p>
-        </header>
-        <div class="countdown" id="countdown" data-target="2027-02-27T11:30:00+03:00"></div>>
+    <main class="page">
+        <!-- Левая колонка: карточка-приглашение -->
+        <section class="left-col">
+            <div class="image-card">
+                <img src="../images/card1.jpg" alt="Приглашение на свадьбу"/>
+                <div class="overlay-text">Приглашение для семьи</div>
+            </div>
+        </section>
+        <!-- Правая колонка: когда, таймер, календарь и где -->
+        <aside class="right-col">
+            <div class="section-block">
+                <div class="kicker"><span>—</span> КОГДА <span>—</span></div>
+                <div class="big-date">27 <em>февраля</em></div>
+                <div class="sub-time">Суббота · 14:00</div>
+            </div>
+
+            <div class="section-block">
+                <div class="kicker">ДО ВСТРЕЧИ</div>
+                <div
+                    class="countdown"
+                    id="countdown"
+                    data-target="2027-02-27T14:00:00+03:00"
+                ></div>
+
+                <button class="calendar-btn" id="add-to-calendar" type="button">
+                Добавить в календарь
+                </button>
+            </div>
+
+            <div class="section-block">
+                <div class="kicker"><span>—</span> ГДЕ <span>—</span></div>
+                <div class="place-name">Отдел ЗАГС по Раменскому городскому округ</div>
+                <div class="place-address">Московская область, г. Раменское, ул. Красноармейская, д. 2</div>
+
+                <div class="map-actions">
+                    <a
+                        class="map-btn"
+                        href="https://yandex.ru/maps/?rtext=~55.570148,38.228668&rtt=auto"
+                        target="_blank"
+                        rel="noopener"
+                    >
+                        Яндекс.Карты
+                    </a>
+                </div>
+            </div>
+        </aside>
     </main>
 </body>
 </html>
