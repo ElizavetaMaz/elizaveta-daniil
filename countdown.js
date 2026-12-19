@@ -49,30 +49,4 @@
     render();
     setInterval(render, 1000);
   }
-
-  const calBtn = document.getElementById("add-to-calendar");
-  if (calBtn) {
-    calBtn.addEventListener("click", function () {
-      const icsContent = [
-        "BEGIN:VCALENDAR",
-        "VERSION:2.0",
-        "PRODID:-//Wedding Invite//RU",
-        "BEGIN:VEVENT",
-        "DTSTART:20270227T110000Z",
-        "DTEND:20270227T130000Z",
-        "SUMMARY:Свадьба — регистрация в ЗАГСе",
-        "LOCATION:ЗАГС",
-        "END:VEVENT",
-        "END:VCALENDAR"
-      ].join("\r\n");
-
-      const blob = new Blob([icsContent], { type: "text/calendar;charset=utf-8" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = "wedding-27-02-2027.ics";
-      a.click();
-      URL.revokeObjectURL(url);
-    });
-  }
 })();
